@@ -8,6 +8,7 @@ import {
   SITE_URL,
 } from '@/config/site';
 import { PlayerProvider } from '@/context/PlayerContext';
+import ProtectContent from '@/components/ProtectContent';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -66,6 +67,7 @@ export default function RootLayout({
         />
       </head>
       <body>
+        <ProtectContent />
         <PlayerProvider>{children}</PlayerProvider>
       </body>
     </html>
