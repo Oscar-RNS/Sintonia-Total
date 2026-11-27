@@ -1,0 +1,21 @@
+# Dependencias y compilación de Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Variables de entorno y datos privados
+.env*
+data/
+scripts/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Herramientas locales / temporales
+.atl/
+odd/
+*.log
