@@ -160,7 +160,7 @@ export function DirectorioEstaciones({
   const todasActiva = generoActivo === null && !soloFavoritos;
 
   return (
-    <section id="estaciones" className="mt-32 scroll-mt-28">
+    <section id="estaciones" className="mt-12 md:mt-40 scroll-mt-28">
       <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
         <div>
           <div className="mb-4 flex items-center gap-3">

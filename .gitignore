@@ -17,5 +17,6 @@ desktop.ini
 
 # Herramientas locales / temporales
 .atl/
+.engram/
 odd/
 *.log

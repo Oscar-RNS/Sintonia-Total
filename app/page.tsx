@@ -93,7 +93,7 @@ export default function PaginaInicio() {
         </nav>
       </header>
 
-      <main id="inicio" className="mx-auto w-full max-w-7xl px-4 pb-40 pt-12 md:px-8">
+      <main id="inicio" className="mx-auto scroll-mt-18 w-full max-w-7xl px-4 pb-40 pt-10 md:pt-15 md:px-8">
         <section className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-50">
           <div className="min-w-0">
             <div className="mb-6 flex items-center gap-3">
@@ -109,7 +109,7 @@ export default function PaginaInicio() {
               <span className="red-text">Sin límites.</span>
             </h1>
 
-            <p className="mt-6 max-w-lg text-base leading-relaxed text-zinc-400">
+            <p className="mt-6 max-w-lg text-xs sm:text-base leading-relaxed text-zinc-400">
               Tus estaciones favoritas, en un solo lugar. Descubre nuevos sonidos, conecta con tu
               música y lleva el ritmo contigo.
             </p>

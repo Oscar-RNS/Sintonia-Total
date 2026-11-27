@@ -15,7 +15,7 @@ export function Buscador() {
         onChange={(evento) => setConsulta(evento.target.value)}
         placeholder="Busca por nombre, género o ciudad..."
         aria-label="Buscar emisoras por nombre, género o ciudad"
-        className="w-full bg-transparent text-xs text-white outline-none placeholder:text-zinc-600"
+        className="min-w-0 w-full bg-transparent text-base text-white outline-none placeholder:text-zinc-600"
       />
     </label>
   );

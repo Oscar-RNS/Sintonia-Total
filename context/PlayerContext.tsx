@@ -67,7 +67,7 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
   const [cargando, setCargando] = useState(false);
   const [errorAudio, setErrorAudio] = useState<string | null>(null);
   const [volumen, setVolumenState] = useState(0.8);
-  const [barraVisible, setBarraVisible] = useState(true);
+  const [barraVisible, setBarraVisible] = useState(false);
   const [favoritos, setFavoritos] = useState<string[]>([]);
   const [estado, setEstado] = useState<EstadoAudio>('Listo para conectar');
 
