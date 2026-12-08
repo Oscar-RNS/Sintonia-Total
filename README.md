@@ -23,25 +23,9 @@
 
 | Capa | Tecnología | Versión |
 |---|---|---|
-| Framework | [Next.js](https://nextjs.org/) (App Router) | 16.4.6 |
-| UI | [React](https://react.dev/) | 19.3.1 |
-| Lenguaje | [TypeScript](https://www.typescriptlang.org/) (strict mode) | 5.9.3 |
-| Estilos | [Tailwind CSS](https://tailwindcss.com/) | 4.3.5 |
+| Framework | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-plain.svg" width="20" height="20" alt="Next.js" /> Next.js (App Router) | 16.4.6 |
+| UI | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="20" height="20" alt="React" /> React | 19.3.1 |
+| Lenguaje | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" width="20" height="20" alt="TypeScript" /> TypeScript (strict mode) | 5.9.3 |
+| Estilos | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="20" height="20" alt="Tailwind" /> Tailwind CSS | 4.3.5 |   
 
 ---
-
-## 🚀 Puesta en marcha
-
-### Prerrequisitos
-
-- **Node.js** 20+
-- **npm** 10+
-
-### Instalación
-
-```bash
-# Instalar dependencias
-npm install
-npm run dev        # servidor de desarrollo en http://localhost:3000
-npm run typecheck  # tsc --noEmit, validación estricta de tipos
-npm run build      # exportación estática hacia out/
